@@ -1,0 +1,155 @@
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #f8fafc;
+    line-height: 1.7;
+}
+
+header {
+    background: linear-gradient(135deg, #0a2463, #283b99);
+    color: white;
+    padding: 28px;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+
+header h2 {
+    color: #facc15;
+    margin: 8px 0;
+    font-size: 26px;
+}
+
+header p {
+    font-size: 17px;
+    opacity: 0.9;
+}
+
+nav {
+    background-color: #0a1a5c;
+    padding: 13px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 99;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 14px;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #facc15;
+    color: #0a1a5c;
+}
+
+section {
+    width: 92%;
+    max-width: 1000px;
+    margin: 25px auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+h2 {
+    color: #0a2463;
+    border-bottom: 3px solid #facc15;
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 18px 0;
+}
+
+th, td {
+    border: 1px solid #e2e8f0;
+    padding: 13px;
+    text-align: left;
+}
+
+th {
+    background-color: #0a2463;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #fefce8;
+}
+
+ul {
+    margin-left: 25px;
+    line-height: 1.9;
+    color: #333;
+}
+
+.form-group {
+    margin: 16px 0;
+}
+
+label {
+    display: inline-block;
+    width: 180px;
+    font-weight: bold;
+    color: #0f172a;
+}
+
+input, select, textarea {
+    padding: 8px;
+    width: 280px;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+button {
+    padding: 10px 22px;
+    background-color: #16a34a;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 500;
+    margin: 8px 6px;
+    transition: 0.2s;
+}
+
+button[type="reset"] {
+    background-color: #dc2626;
+}
+
+button:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+
+img {
+    width: 100%;
+    max-width: 800px;
+    margin-top: 18px;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.12);
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #0a2463;
+    color: white;
+    margin-top: 35px;
+}

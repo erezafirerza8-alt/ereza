@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Galeri - Babel All Star vs Persib</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f8fafc;
+            padding: 25px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #0a2463;
+            margin-bottom: 30px;
+        }
+
+        a {
+            display: inline-block;
+            color: #0a2463;
+            text-decoration: none;
+            margin-bottom: 22px;
+            font-weight: bold;
+        }
+
+        a:hover {
+            color: #facc15;
+        }
+
+        .galeri {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+            gap: 22px;
+        }
+
+        .galeri-item {
+            background-color: white;
+            padding: 14px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+            text-align: center;
+        }
+
+        .galeri-item img {
+            width: 100%;
+            height: 490px;
+            object-fit: cover;
+            border-radius: 7px;
+        }
+
+        .galeri-item p {
+            margin-top: 12px;
+            color: #1e293b;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+
+    <a href="index.html" class="tombol-kembali">← Kembali ke Halaman Utama</a>
+    <h1>GALERI PERTANDINGAN</h1>
+
+    <div class="galeri">
+        <div class="galeri-item">
+            <img src="poster.jpeg" alt="Poster Pertandingan">
+            <p>Poster Resmi</p>
+        </div>
+        <div class="galeri-item">
+            <img src="stadion.webp" alt="Stadion Depati Amir">
+            <p>Stadion Depati Amir</p>
+        </div>
+        <div class="galeri-item">
+            <img src="persib.png" alt="Logo Persib">
+            <p>Persib Bandung</p>
+        </div>
+        <div class="galeri-item">
+            <img src="babel alstar.png" alt="Logo Babel All Star">
+            <p>Babel All Star</p>
+        </div>
+        </div>
+    </div>
+
+</body>
+</html>

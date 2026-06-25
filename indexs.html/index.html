@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pemesanan Tiket Babel All Star vs Persib</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Header -->
+ <a href="galeri.html" class="tombol-kembali">← Kembali ke Halaman Utama</a>
+<header>
+    <h1>PEMESANAN TIKET PERTANDINGAN</h1>
+    <h2>BABEL ALL STAR vs PERSIB</h2>
+    <p>Legenda Juara Goes To Bangka | Stadion Depati Amir, 18 Juli 2026</p>
+</header>
+
+<!-- Navigasi -->
+<nav>
+    <a href="#tentang">Tentang Pertandingan</a>
+    <a href="#harga">Harga Tiket</a>
+    <a href="#lokasi">Lokasi & Jadwal</a>
+    <a href="#info">Info Pembelian</a>
+    <a href="#pesan">Form Pemesanan</a>
+    <a href="img/img.html" class="tombol-galeri">Galeri</a>
+    
+</nav>
+
+<!-- Halaman Tentang Pertandingan -->
+<section id="tentang">
+    <h2>Tentang Pertandingan</h2>
+    <p>
+        Pertandingan persahabatan "Babel All Star vs Persib Champions 2014" digelar dalam rangka menginspirasi kebangkitan sepak bola Bangka Belitung. Pertandingan ini mempertemukan legenda-legenda terbaik Persib juara 2014 melawan tim pilihan terbaik Babel.
+    </p>
+    <p>
+        Saksikan aksi para bintang lapangan hijau di Stadion Depati Amir, Pangkalpinang. Dapatkan tiketnya dan dukung tim kesayangan Anda!
+    </p>
+    <img src="d:\UAS_0022537\poster.jpeg" alt="Poster Babel All Star vs Persib">
+</section>
+
+<!-- Halaman Harga Tiket -->
+<section id="harga">
+    <h2>Harga Tiket Berdasarkan Tribun</h2>
+    <table>
+        <tr>
+            <th>Zona Tribun</th>
+            <th>Harga Satuan</th>
+            <th>Paket Khusus</th>
+        </tr>
+        <tr>
+            <td>Tribun Utara</td>
+            <td>Rp 35.000</td>
+            <td>3 Tiket = Rp 100.000</td>
+        </tr>
+        <tr>
+            <td>Tribun Selatan</td>
+            <td>Rp 35.000</td>
+            <td>3 Tiket = Rp 100.000</td>
+        </tr>
+        <tr>
+            <td>Tribun Timur</td>
+            <td>Rp 70.000</td>
+            <td>-</td>
+        </tr>
+        <tr>
+            <td>Tribun Barat</td>
+            <td>Rp 100.000</td>
+            <td>-</td>
+        </tr>
+    </table>
+    <p style="color:#b45309; margin-top:10px;">
+        ⚠️ Tiket tidak dijual di lokasi. Hanya tersedia sesuai kuota yang ada.
+    </p>
+</section>
+
+<!-- Halaman Lokasi & Jadwal -->
+<section id="lokasi">
+    <h2>Jadwal & Lokasi</h2>
+    <table>
+        <tr>
+            <th>Keterangan</th>
+            <th>Detail</th>
+        </tr>
+        <tr>
+            <td>Hari & Tanggal</td>
+            <td>Sabtu, 18 Juli 2026</td>
+        </tr>
+        <tr>
+            <td>Tempat</td>
+            <td>Stadion Depati Amir, Pangkalpinang, Bangka Belitung</td>
+        </tr>
+        <tr>
+            <td>Pintu Masuk</td>
+            <td>Buka 2 jam sebelum pertandingan dimulai</td>
+        </tr>
+        <tr>
+            <td>Penyelenggara</td>
+            <td>Babel Super Championship & Artatix</td>
+        </tr>
+    </table>
+</section>
+
+<!-- Halaman Info Pembelian -->
+<section id="info">
+    <h2>Info & Kontak Pembelian</h2>
+    <p>Anda bisa menghubungi kontak resmi berikut untuk informasi lebih lanjut:</p>
+    <ul>
+        <li>📱 Jose Yock: <strong>0852-6734-6200</strong></li>
+        <li>📱 Alvian: <strong>0819-9567-5395</strong></li>
+        <li>💻 Resmi: <strong>Artatix Platform</strong></li>
+    </ul>
+    <p style="margin-top:12px; color:#dc2626;">
+        * Tiket terbatas, segera pesan sebelum kehabisan.
+    </p>
+</section>
+
+<!-- Halaman Form Pemesanan -->
+<section id="pesan">
+    <h2>Formulir Pemesanan Tiket</h2>
+    <form>
+        <div class="form-group">
+            <label>Nama Lengkap</label> :
+            <input type="text" name="nama" placeholder="Sesuai KTP" required>
+        </div>
+        <div class="form-group">
+            <label>Nomor HP / WA</label> :
+            <input type="tel" name="hp" placeholder="08xx-xxxx-xxxx" required>
+        </div>
+        <div class="form-group">
+            <label>Pilih Zona Tribun</label> :
+            <select name="tribun" required>
+                <option value="">-- Pilih Tribun --</option>
+                <option>Tribun Utara - Rp 35.000</option>
+                <option>Tribun Selatan - Rp 35.000</option>
+                <option>Tribun Timur - Rp 70.000</option>
+                <option>Tribun Barat - Rp 100.000</option>
+            </select>
+        </div>
+        <div class="form-group">
+            <label>Jumlah Tiket</label> :
+            <input type="number" name="jumlah" min="1" max="10" value="1" required>
+        </div>
+        <div class="form-group">
+            <label>Metode Pembayaran</label> :
+            <select name="bayar" required>
+                <option value="">-- Pilih --</option>
+                <option>Transfer Bank</option>
+                <option>Artatix</option>
+                <option>Hubungi Admin</option>
+            </select>
+        </div>
+        <div class="form-group">
+            <label>Catatan Tambahan</label> :
+            <textarea name="catatan" rows="3" placeholder="Contoh: Pesan paket 3 tiket..."></textarea>
+        </div>
+
+        <button type="submit">Kirim Pesanan</button>
+        <button type="reset">Reset Form</button>
+    </form>
+</section>
+
+
+<footer>
+    <p>&copy; 2026 Pemesanan Tiket Babel All Star vs Persib | Resmi & Terpercaya | #LegendaJuaraGoesToBangka</p>
+</footer>
+
+</body>
+</html>
